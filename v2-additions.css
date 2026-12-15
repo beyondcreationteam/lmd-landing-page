@@ -1,0 +1,193 @@
+/* ==========================================================================
+   v2-additions.css  (loaded after the Elementor/WordPress CSS, BEFORE responsive-fixes.css)
+   Client change request v2:
+     A. "The Reeds" project section  (styles cloned from the Karaiskaki template + small extras)
+     B. Project cards row (replaces the living-room image above Karaiskaki)
+     C. "Stay ahead with LMD Greece" tagline lockup under the header + footer logos
+   ========================================================================== */
+
+/* Brand fonts already loaded by the page: "SwearDisplayDemo-Regular" (display), "Ogg Regular Italic" (accent), "Avenir Book" (body) */
+
+/* ---- 0. In-page anchors: keep section tops clear of the sticky header pill ---- */
+#projects, #karaiskaki, #archimidous, #the-reeds { scroll-margin-top: 120px; }
+html { scroll-behavior: smooth; }
+@media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
+
+/* ==========================================================================
+   A. THE REEDS
+   ========================================================================== */
+/* A1. Element rules cloned 1:1 from the Karaiskaki section (new Elementor ids) */
+.elementor-13 .elementor-element.elementor-element-24cb436{--display:flex;--flex-direction:column;--container-widget-width:100%;--container-widget-height:initial;--container-widget-flex-grow:0;--container-widget-align-self:initial;--flex-wrap-mobile:wrap;--padding-top:75px;--padding-bottom:10px;--padding-left:10px;--padding-right:10px;}
+.elementor-13 .elementor-element.elementor-element-34dde39{text-align:start;}
+.elementor-13 .elementor-element.elementor-element-34dde39 img{max-width:26%;}
+.elementor-13 .elementor-element.elementor-element-967c034{--display:flex;--flex-direction:row;--container-widget-width:initial;--container-widget-height:100%;--container-widget-flex-grow:1;--container-widget-align-self:stretch;--flex-wrap-mobile:wrap;--gap:20px 20px;--row-gap:20px;--column-gap:20px;--padding-top:10px;--padding-bottom:25px;--padding-left:10px;--padding-right:10px;}
+.elementor-13 .elementor-element.elementor-element-3b5259d{--display:flex;--flex-direction:column;--container-widget-width:100%;--container-widget-height:initial;--container-widget-flex-grow:0;--container-widget-align-self:initial;--flex-wrap-mobile:wrap;--justify-content:center;--gap:25px 25px;--row-gap:25px;--column-gap:25px;--padding-top:0px;--padding-bottom:0px;--padding-left:0px;--padding-right:0px;}
+.elementor-13 .elementor-element.elementor-element-22814db{text-align:start;}
+.elementor-13 .elementor-element.elementor-element-22814db .elementor-heading-title{font-family:"SwearDisplayDemo-Regular", Sans-serif;font-size:32px;font-weight:400;color:#000000;}
+.elementor-13 .elementor-element.elementor-element-fb5651e{--display:flex;--flex-direction:row;--container-widget-width:calc( ( 1 - var( --container-widget-flex-grow ) ) * 100% );--container-widget-height:100%;--container-widget-flex-grow:1;--container-widget-align-self:stretch;--flex-wrap-mobile:wrap;--align-items:center;--padding-top:0px;--padding-bottom:10px;--padding-left:0px;--padding-right:0px;}
+.elementor-13 .elementor-element.elementor-element-35a26dd{--divider-border-style:solid;--divider-color:#000;--divider-border-width:2.3px;width:var( --container-widget-width, 15% );max-width:15%;--container-widget-width:15%;--container-widget-flex-grow:0;}
+.elementor-13 .elementor-element.elementor-element-35a26dd .elementor-divider-separator{width:100%;}
+.elementor-13 .elementor-element.elementor-element-35a26dd .elementor-divider{padding-block-start:15px;padding-block-end:15px;}
+.elementor-13 .elementor-element.elementor-element-13b857f{text-align:center;}
+.elementor-13 .elementor-element.elementor-element-13b857f .elementor-heading-title{font-family:"Ogg Regular Italic", Sans-serif;font-size:32px;font-weight:normal;font-style:italic;color:#000000;}
+.elementor-13 .elementor-element.elementor-element-78ff27d{font-family:"Avenir Book", Sans-serif;font-size:16.5px;font-weight:400;color:#000000;}
+.elementor-13 .elementor-element.elementor-element-73b901e{--display:flex;--flex-direction:row;--container-widget-width:initial;--container-widget-height:100%;--container-widget-flex-grow:1;--container-widget-align-self:stretch;--flex-wrap-mobile:wrap;--gap:40px 40px;--row-gap:40px;--column-gap:40px;--padding-top:0px;--padding-bottom:0px;--padding-left:0px;--padding-right:0px;}
+.elementor-13 .elementor-element.elementor-element-194ddea .elementor-button{background-color:#61CE7000;font-family:"Avenir Book", Sans-serif;font-size:17px;font-weight:500;fill:#000000;color:#000000;border-style:solid;border-width:1px 1px 1px 1px;border-color:#000000;border-radius:7px 7px 7px 7px;}
+.elementor-13 .elementor-element.elementor-element-194ddea .elementor-button:hover, .elementor-13 .elementor-element.elementor-element-194ddea .elementor-button:focus{background-color:#000000;color:#FFFFFF;}
+.elementor-13 .elementor-element.elementor-element-194ddea .elementor-button:hover svg, .elementor-13 .elementor-element.elementor-element-194ddea .elementor-button:focus svg{fill:#FFFFFF;}
+.elementor-13 .elementor-element.elementor-element-943ece2 .elementor-button{background-color:#61CE7000;font-family:"Avenir Book", Sans-serif;font-size:17px;font-weight:500;fill:#000000;color:#000000;border-style:solid;border-width:1px 1px 1px 1px;border-color:#000000;border-radius:7px 7px 7px 7px;}
+.elementor-13 .elementor-element.elementor-element-943ece2 .elementor-button:hover, .elementor-13 .elementor-element.elementor-element-943ece2 .elementor-button:focus{background-color:#000000;color:#FFFFFF;}
+.elementor-13 .elementor-element.elementor-element-943ece2 .elementor-button:hover svg, .elementor-13 .elementor-element.elementor-element-943ece2 .elementor-button:focus svg{fill:#FFFFFF;}
+.elementor-13 .elementor-element.elementor-element-05b55fd{--display:flex;--flex-direction:column;--container-widget-width:100%;--container-widget-height:initial;--container-widget-flex-grow:0;--container-widget-align-self:initial;--flex-wrap-mobile:wrap;--padding-top:0px;--padding-bottom:0px;--padding-left:10px;--padding-right:0px;}
+.elementor-13 .elementor-element.elementor-element-65c6f93 img{border-radius:20px 20px 20px 20px;}
+.elementor-13 .elementor-element.elementor-element-e628e7c{--display:flex;--flex-direction:column;--container-widget-width:100%;--container-widget-height:initial;--container-widget-flex-grow:0;--container-widget-align-self:initial;--flex-wrap-mobile:wrap;--padding-top:10px;--padding-bottom:70px;--padding-left:10px;--padding-right:10px;}
+.elementor-13 .elementor-element.elementor-element-5d9cf14{--e-image-carousel-slides-to-show:1;margin:0px 0px calc(var(--kit-widget-spacing, 0px) + 0px) 0px;padding:0px 0px 10px 0px;}
+.elementor-13 .elementor-element.elementor-element-5d9cf14 .elementor-swiper-button.elementor-swiper-button-prev, .elementor-13 .elementor-element.elementor-element-5d9cf14 .elementor-swiper-button.elementor-swiper-button-next{font-size:60px;}
+.elementor-13 .elementor-element.elementor-element-5d9cf14 .swiper-pagination-bullet{--swiper-pagination-bullet-horizontal-gap:0px;--swiper-pagination-bullet-vertical-gap:0px;background:#8D8D8D;}
+.elementor-13 .elementor-element.elementor-element-5d9cf14 .swiper-pagination-bullet:not(.swiper-pagination-bullet-active){background:#DCDCDC;opacity:1;}
+.elementor-13 .elementor-element.elementor-element-5d9cf14 .elementor-image-carousel-wrapper .elementor-image-carousel .swiper-slide-image{border-radius:20px 20px 20px 20px;}
+@media(min-width:768px){
+.elementor-13 .elementor-element.elementor-element-24cb436{--content-width:1300px;}
+.elementor-13 .elementor-element.elementor-element-967c034{--content-width:1300px;}
+.elementor-13 .elementor-element.elementor-element-3b5259d{--width:50%;}
+.elementor-13 .elementor-element.elementor-element-05b55fd{--width:50%;}
+.elementor-13 .elementor-element.elementor-element-e628e7c{--content-width:1300px;}
+}
+@media(max-width:767px){
+.elementor-13 .elementor-element.elementor-element-24cb436{--padding-top:70px;--padding-bottom:25px;--padding-left:15px;--padding-right:15px;}
+.elementor-13 .elementor-element.elementor-element-34dde39 img{max-width:56%;}
+.elementor-13 .elementor-element.elementor-element-3b5259d{--gap:20px 20px;--row-gap:20px;--column-gap:20px;--padding-top:0px;--padding-bottom:0px;--padding-left:5px;--padding-right:5px;}
+.elementor-13 .elementor-element.elementor-element-22814db .elementor-heading-title{font-size:26px;}
+.elementor-13 .elementor-element.elementor-element-13b857f .elementor-heading-title{font-size:26px;}
+.elementor-13 .elementor-element.elementor-element-78ff27d{font-size:16px;}
+.elementor-13 .elementor-element.elementor-element-73b901e{--gap:18px 18px;--row-gap:18px;--column-gap:18px;--padding-top:7px;--padding-bottom:10px;--padding-left:0px;--padding-right:0px;}
+.elementor-13 .elementor-element.elementor-element-194ddea .elementor-button{font-size:16px;padding:12px 16px 11px 16px;}
+.elementor-13 .elementor-element.elementor-element-943ece2 .elementor-button{font-size:16px;padding:12px 16px 11px 16px;}
+.elementor-13 .elementor-element.elementor-element-05b55fd{--padding-top:0px;--padding-bottom:0px;--padding-left:0px;--padding-right:0px;}
+.elementor-13 .elementor-element.elementor-element-05b55fd.e-con{--order:-99999 /* order start hack */;}
+.elementor-13 .elementor-element.elementor-element-5d9cf14{padding:0px 0px 0px 0px;}
+.elementor-13 .elementor-element.elementor-element-5d9cf14 .elementor-swiper-button.elementor-swiper-button-prev, .elementor-13 .elementor-element.elementor-element-5d9cf14 .elementor-swiper-button.elementor-swiper-button-next{font-size:50px;}
+}
+/* End custom CSS */
+/* Start custom CSS for image-carousel, class: .elementor-element-5d9cf14 */.slid1 .swiper-pagination {
+    display: flex;
+    width: 100%;
+}
+/* A2. Text stand-in for the wordmark (PLACEHOLDER - swap for the official logo image) */
+.lmd-wordmark {
+  display: inline-block;
+  font-family: "SwearDisplayDemo-Regular", serif;
+  font-size: clamp(38px, 4.4vw, 62px);
+  line-height: 1.05;
+  letter-spacing: .01em;
+  color: #000;
+}
+/* A3. Render is portrait; keep the same visual rhythm as the Karaiskaki photo (742x787) */
+.lmd-reeds-photo { display: block; width: 100%; height: auto; aspect-ratio: 742 / 787; object-fit: cover; object-position: 50% 64%; border-radius: 20px; }
+picture { display: contents; }
+.swiper-slide-inner picture { display: contents; }
+
+/* ==========================================================================
+   B. PROJECT CARDS ROW  (format of the LMD site: tall rounded cards, dark overlay, white centred name)
+   ========================================================================== */
+.lmd-projects { width: 100%; padding: 0 10px; margin: 0; box-sizing: border-box; }
+.lmd-projects__inner { max-width: 1300px; margin: 0 auto; }
+.lmd-projects__row {
+  list-style: none; margin: 0; padding: 0;
+  display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 20px;
+}
+.lmd-projects__item { margin: 0; padding: 0; list-style: none; min-width: 0; }
+.lmd-card {
+  position: relative; display: block; width: 100%;
+  aspect-ratio: 4 / 5; border-radius: 20px; overflow: hidden;
+  background: #111; color: #fff; text-decoration: none; isolation: isolate;
+  -webkit-tap-highlight-color: transparent;
+}
+.lmd-card__img {
+  position: absolute; inset: 0; width: 100%; height: 100%; max-width: none;
+  object-fit: cover; object-position: center;
+  transform: scale(1); transition: transform .8s cubic-bezier(.2,.7,.2,1);
+}
+.lmd-card__overlay {
+  position: absolute; inset: 0; z-index: 1;
+  background: linear-gradient(180deg, rgba(0,0,0,.34) 0%, rgba(0,0,0,.46) 55%, rgba(0,0,0,.58) 100%);
+  transition: background .5s ease;
+}
+.lmd-card__body {
+  position: absolute; inset: 0; z-index: 2;
+  display: flex; flex-direction: column; align-items: center; justify-content: center; text-align: center;
+  padding: 24px; gap: 10px;
+  transition: transform .5s cubic-bezier(.2,.7,.2,1);
+}
+.lmd-card__name {
+  font-family: "SwearDisplayDemo-Regular", "Avenir Book", Roboto, sans-serif;
+  font-weight: 400; color: #fff; line-height: 1.08;
+  font-size: clamp(30px, 3.3vw, 46px); letter-spacing: .01em;
+  text-shadow: 0 2px 18px rgba(0,0,0,.28);
+}
+.lmd-card__loc {
+  font-family: "Avenir Book", Roboto, sans-serif; color: rgba(255,255,255,.92);
+  font-size: 14px; letter-spacing: .22em; text-transform: uppercase;
+}
+.lmd-card__cta {
+  position: absolute; left: 0; right: 0; bottom: 26px; z-index: 2; text-align: center;
+  font-family: "Avenir Book", Roboto, sans-serif; font-size: 13px; letter-spacing: .2em; text-transform: uppercase; color: #fff;
+  opacity: 0; transform: translateY(8px); transition: opacity .4s ease, transform .4s ease;
+}
+.lmd-card__cta::after { content: ""; display: block; width: 28px; height: 1px; margin: 9px auto 0; background: #fff; transition: width .4s ease; }
+/* hover / keyboard focus state */
+.lmd-card:hover .lmd-card__img, .lmd-card:focus-visible .lmd-card__img { transform: scale(1.07); }
+.lmd-card:hover .lmd-card__overlay, .lmd-card:focus-visible .lmd-card__overlay {
+  background: linear-gradient(180deg, rgba(0,0,0,.46) 0%, rgba(0,0,0,.58) 55%, rgba(0,0,0,.72) 100%);
+}
+.lmd-card:hover .lmd-card__body, .lmd-card:focus-visible .lmd-card__body { transform: translateY(-14px); }
+.lmd-card:hover .lmd-card__cta, .lmd-card:focus-visible .lmd-card__cta { opacity: 1; transform: none; }
+.lmd-card:hover .lmd-card__cta::after, .lmd-card:focus-visible .lmd-card__cta::after { width: 56px; }
+.lmd-card:focus-visible { outline: 3px solid #000; outline-offset: 3px; }
+/* touch devices have no hover: show the call-to-action all the time */
+@media (hover: none) { .lmd-card__cta { opacity: .9; transform: none; } .lmd-card__body { transform: translateY(-14px); } }
+
+/* tablet: still three across, slightly tighter */
+@media (max-width: 1024px) { .lmd-projects__row { gap: 14px; } .lmd-card__name { font-size: clamp(24px, 3.4vw, 34px); } .lmd-card__loc { font-size: 12px; letter-spacing: .16em; } }
+
+/* mobile: horizontal scroll-snap carousel (scrolls inside the row, never the page) */
+@media (max-width: 767px) {
+  .lmd-projects { padding: 0; }
+  .lmd-projects__row {
+    display: flex; gap: 12px; overflow-x: auto; overscroll-behavior-x: contain;
+    scroll-snap-type: x mandatory; -webkit-overflow-scrolling: touch;
+    padding: 0 15px 6px; scroll-padding: 0 15px; scrollbar-width: none;
+  }
+  .lmd-projects__row::-webkit-scrollbar { display: none; }
+  .lmd-projects__item { flex: 0 0 78%; max-width: 330px; scroll-snap-align: center; }
+  .lmd-card__name { font-size: 32px; }
+  .lmd-card__loc { font-size: 12px; }
+}
+@media (prefers-reduced-motion: reduce) { .lmd-card__img, .lmd-card__body, .lmd-card__cta, .lmd-card__overlay { transition: none; } }
+
+/* ==========================================================================
+   C. TAGLINE LOCKUP  - sits directly under the LMD GREECE logo and is exactly as wide as the logo
+      (width:0 + min-width:100% stops it widening the logo box).
+      >=768px : one line, justified   "Stay ahead with" (Ogg italic, left)  ....  "LMD GREECE" (Avenir caps, right)
+      <768px  : two short stacked lines so it stays legible on phones (header has little horizontal room)
+   ========================================================================== */
+.elementor-element-234eaf6, .elementor-element-dc18ca7 { width: fit-content; max-width: 100%; }
+.elementor-element-234eaf6 .elementor-icon-wrapper { text-align: left; }
+.lmd-tagline {
+  display: flex; align-items: baseline; justify-content: space-between; gap: .5em;
+  width: 0; min-width: 100%; box-sizing: border-box;
+  margin: 3px 0 0; padding: 5px 0 0; border-top: 1px solid currentColor;   /* hairline echoes the divider used in the section headings */
+  white-space: nowrap; line-height: 1; text-align: left; color: #000;
+}
+.lmd-tagline__lead  { font-family: "Ogg Regular Italic", Georgia, serif; font-style: italic; font-size: 12.2px; letter-spacing: .01em; }
+.lmd-tagline__brand { font-family: "Avenir Book", Roboto, sans-serif; font-size: 7.2px; letter-spacing: .2em; text-transform: uppercase; margin-right: -.2em; }
+.lmd-tagline--footer { color: #fff; margin-top: 8px; padding-top: 8px; border-top-color: rgba(255,255,255,.5); }
+.lmd-tagline--footer .lmd-tagline__lead  { font-size: 17px; }
+.lmd-tagline--footer .lmd-tagline__brand { font-size: 10px; }
+@media (max-width: 767px) {
+  .lmd-tagline--header { flex-direction: column; align-items: flex-start; justify-content: flex-start; gap: 4px; margin-top: 2px; padding-top: 4px; }
+  .lmd-tagline--header .lmd-tagline__lead  { font-size: 11.5px; }
+  .lmd-tagline--header .lmd-tagline__brand { font-size: 6.6px; margin-right: 0; }
+  .lmd-tagline--footer .lmd-tagline__lead  { font-size: 12px; }
+  .lmd-tagline--footer .lmd-tagline__brand { font-size: 7px; }
+}
