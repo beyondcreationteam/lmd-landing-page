@@ -1,0 +1,63 @@
+/* ==========================================================================
+   responsive-fixes.css  (loaded LAST, after every other stylesheet)
+   Overrides only what breaks on narrow screens in the original page.
+   ========================================================================== */
+
+/* 0. Never allow sideways page scroll (safety net; real causes fixed below) */
+html, body { max-width: 100%; overflow-x: clip; } /* clip (not hidden) keeps sticky header working */
+
+/* 1. MAILCHIMP SIGNUP  (#mc_embed_signup)
+   Original inline rule: #mc_embed_signup{... width:600px;}  -> forced 610px page
+   width on phones. Now fluid, capped at 600px on large screens.
+   (html body ... + !important beats the inline <style> block that sits in <body>.) */
+html body #mc_embed_signup {
+  width: 100% !important;
+  max-width: 600px;
+  box-sizing: border-box;
+}
+/* make everything inside the form fluid as well */
+html body #mc_embed_shell,
+html body #mc_embed_signup #mc_embed_signup_scroll,
+html body #mc_embed_signup .mc-field-group,
+html body #mc_embed_signup .clear {
+  /* widths stay Mailchimp's own (96% etc.) so desktop is pixel-identical; just cap them */
+  max-width: 100%;
+  box-sizing: border-box;
+}
+html body #mc_embed_signup input.email,
+html body #mc_embed_signup input[type="email"],
+html body #mc_embed_signup input[type="text"],
+html body #mc_embed_signup input.button,
+html body #mc_embed_signup .button {
+  /* no forced width here: keeps Mailchimp's own desktop sizing; max-width stops any overflow */
+  max-width: 100%;
+  box-sizing: border-box;
+}
+html body #mc_embed_signup .mc-field-group { min-height: 0; }
+html body #mc_embed_signup .response { max-width: 100%; box-sizing: border-box; overflow-wrap: anywhere; }
+/* Mailchimp CSS gives the <form> a 20px side margin; with width:100% that pushed it past the right edge
+   on phones. width:auto lets the form fill the remaining space inside its margins (desktop look unchanged). */
+html body #mc_embed_signup form { width: auto; max-width: 100%; box-sizing: border-box; }
+html body #mc_embed_signup input.email,
+html body #mc_embed_signup .button { margin-left: 0; margin-right: 0; }
+
+/* 2. Media: images/video/iframes can never be wider than their container */
+img, video, iframe, svg, canvas { max-width: 100%; }
+img, video { height: auto; }
+.swiper-slide-image, .elementor-widget-image img { max-width: 100%; height: auto; }
+
+/* 3. Box sizing + long words */
+*, *::before, *::after { box-sizing: border-box; }
+h1, h2, h3, h4, h5, h6, p, a, li, label, span { overflow-wrap: break-word; }
+
+/* 4. Forms / form widgets: inputs must not exceed their column */
+input, select, textarea, button { max-width: 100%; }
+.wpcf7, .wpcf7 form, .wpcf7-form-control-wrap, .wpcf7 .iti, .wpcf7 .country-select { max-width: 100%; }
+.iti { width: 100%; }
+.iti__country-list, .country-list { max-width: calc(100vw - 32px); }
+
+/* 5. Elementor containers: avoid fixed-px widths forcing overflow on phones */
+@media (max-width: 767px) {
+  .e-con, .e-con-inner, .elementor-widget, .elementor-widget-container { max-width: 100%; }
+  .elementor-widget-html { overflow: hidden; }
+}
