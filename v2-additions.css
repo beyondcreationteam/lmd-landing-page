@@ -9,8 +9,17 @@
 /* Brand fonts already loaded by the page: "SwearDisplayDemo-Regular" (display), "Ogg Regular Italic" (accent), "Avenir Book" (body) */
 
 /* ---- 0. In-page anchors: keep section tops clear of the sticky header pill ---- */
-#projects, #karaiskaki, #archimidous, #the-reeds { scroll-margin-top: 120px; }
+#projects, #karaiskaki, #archimidous, #the-reeds, #golden, #Contactus { scroll-margin-top: 120px; }
+@media (max-width: 767px) {
+  #projects, #karaiskaki, #archimidous, #the-reeds, #golden, #Contactus { scroll-margin-top: 180px; }
+}
 html { scroll-behavior: smooth; }
+
+/* Inquiry validation uses the existing Contact Form 7 tip and response styles.
+   Keep the tips inside the column on narrow screens, and show the submit is busy. */
+#Contactus .wpcf7-not-valid-tip { max-width: 100%; overflow-wrap: anywhere; margin-top: 6px; }
+#Contactus .wpcf7-response-output { max-width: 100%; overflow-wrap: anywhere; }
+#Contactus .hf-form input[type="submit"]:disabled { opacity: 0.55; cursor: not-allowed; }
 @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
 
 /* ==========================================================================
