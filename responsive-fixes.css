@@ -52,6 +52,36 @@ h1, h2, h3, h4, h5, h6, p, a, li, label, span { overflow-wrap: break-word; }
 /* 4. Forms / form widgets: inputs must not exceed their column */
 input, select, textarea, button { max-width: 100%; }
 .wpcf7, .wpcf7 form, .wpcf7-form-control-wrap, .wpcf7 .iti, .wpcf7 .country-select { max-width: 100%; }
+/* Newsletter line: "Stay Ahead with" plus the wordmark, aligned to the heading size. */
+html body .elementor-element-2691b4b .elementor-heading-title {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  line-height: 1;
+  margin: 0;
+}
+html body img.lmd-stay-logo {
+  display: block;
+  height: 32px;
+  width: auto;
+  max-width: 46vw;
+  vertical-align: middle;
+}
+@media (max-width: 767px) {
+  html body .elementor-element-394b2c5 {
+    flex-direction: row !important;
+    flex-wrap: nowrap !important;
+    justify-content: center;
+    align-items: center;
+    column-gap: 8px;
+  }
+  html body .elementor-13 .elementor-element.elementor-element-9dff78a .elementor-heading-title {
+    font-size: 20px;
+    white-space: nowrap;
+  }
+  html body img.lmd-stay-logo { height: 20px; }
+}
+
 .iti { width: 100%; }
 .iti__country-list, .country-list { max-width: calc(100vw - 32px); }
 
