@@ -3,7 +3,7 @@
    Client change request v2:
      A. "The Reeds" project section  (styles cloned from the Karaiskaki template + small extras)
      B. Project cards row (replaces the living-room image above Karaiskaki)
-     C. "Stay ahead with LMD Greece" tagline lockup under the header + footer logos
+     C. Newsletter line "Stay Ahead with" plus the LMD Greece logo (not under the header or footer logos)
    ========================================================================== */
 
 /* Brand fonts already loaded by the page: "SwearDisplayDemo-Regular" (display), "Ogg Regular Italic" (accent), "Avenir Book" (body) */
@@ -174,29 +174,6 @@ picture { display: contents; }
 }
 @media (prefers-reduced-motion: reduce) { .lmd-card__img, .lmd-card__body, .lmd-card__cta, .lmd-card__overlay { transition: none; } }
 
-/* ==========================================================================
-   C. TAGLINE LOCKUP  - sits directly under the LMD GREECE logo and is exactly as wide as the logo
-      (width:0 + min-width:100% stops it widening the logo box).
-      >=768px : one line, justified   "Stay ahead with" (Ogg italic, left)  ....  "LMD GREECE" (Avenir caps, right)
-      <768px  : two short stacked lines so it stays legible on phones (header has little horizontal room)
-   ========================================================================== */
+/* Header and footer logos stay only as wide as the mark. */
 .elementor-element-234eaf6, .elementor-element-dc18ca7 { width: fit-content; max-width: 100%; }
 .elementor-element-234eaf6 .elementor-icon-wrapper { text-align: left; }
-.lmd-tagline {
-  display: flex; align-items: baseline; justify-content: space-between; gap: .5em;
-  width: 0; min-width: 100%; box-sizing: border-box;
-  margin: 3px 0 0; padding: 5px 0 0; border-top: 1px solid currentColor;   /* hairline echoes the divider used in the section headings */
-  white-space: nowrap; line-height: 1; text-align: left; color: #000;
-}
-.lmd-tagline__lead  { font-family: "Ogg Regular Italic", Georgia, serif; font-style: italic; font-size: 12.2px; letter-spacing: .01em; }
-.lmd-tagline__brand { font-family: "Avenir Book", Roboto, sans-serif; font-size: 7.2px; letter-spacing: .2em; text-transform: uppercase; margin-right: -.2em; }
-.lmd-tagline--footer { color: #fff; margin-top: 8px; padding-top: 8px; border-top-color: rgba(255,255,255,.5); }
-.lmd-tagline--footer .lmd-tagline__lead  { font-size: 17px; }
-.lmd-tagline--footer .lmd-tagline__brand { font-size: 10px; }
-@media (max-width: 767px) {
-  .lmd-tagline--header { flex-direction: column; align-items: flex-start; justify-content: flex-start; gap: 4px; margin-top: 2px; padding-top: 4px; }
-  .lmd-tagline--header .lmd-tagline__lead  { font-size: 11.5px; }
-  .lmd-tagline--header .lmd-tagline__brand { font-size: 6.6px; margin-right: 0; }
-  .lmd-tagline--footer .lmd-tagline__lead  { font-size: 12px; }
-  .lmd-tagline--footer .lmd-tagline__brand { font-size: 7px; }
-}
