@@ -7,12 +7,11 @@
 html, body { max-width: 100%; overflow-x: clip; } /* clip (not hidden) keeps sticky header working */
 
 /* 1. MAILCHIMP SIGNUP  (#mc_embed_signup)
-   Original inline rule: #mc_embed_signup{... width:600px;}  -> forced 610px page
-   width on phones. Now fluid, capped at 600px on large screens.
+   The signup block is width 100% of its column from 320px to 1440px.
    (html body ... + !important beats the inline <style> block that sits in <body>.) */
 html body #mc_embed_signup {
   width: 100% !important;
-  max-width: 600px;
+  max-width: 100%;
   box-sizing: border-box;
 }
 /* make everything inside the form fluid as well */

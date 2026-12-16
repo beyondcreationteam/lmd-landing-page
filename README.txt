@@ -5,8 +5,7 @@ FILES
   index.html            the page
   v2-additions.css      v2 styles: The Reeds section, project cards row, logo tagline (loaded before responsive-fixes.css)
   responsive-fixes.css  all responsive overrides from v1 (loaded last) - unchanged
-  wp-json/...           local stubs for the Contact Form 7 calls (schema + refill) so the page makes no requests to the live site
-  _build/               original HTML, v1 snapshot, build/audit scripts, CHANGES-v2.txt (not needed to view the page)
+  lmd-inquiry.js        contact form submit to the LMD inquiry API (project ids live in LMD_INQUIRY)
 
 v2 CHANGES
   1. New project "The Reeds" (#the-reeds) cloned from the Karaiskaki template: wordmark, heading, details, brochure + viewing buttons, carousel.
@@ -24,6 +23,6 @@ PLACEHOLDERS (search the HTML for "PLACEHOLDER" / "[placeholder]")
 NOTES
   - Removed from the original: Google Analytics, Google Tag Manager, Meta Pixel, emoji loader, speculation-rules prefetch.
   - Mailchimp newsletter form still posts to the original lmdgreece.us4.list-manage.com URL.
-  - Contact Form 7: the form is the original markup, but submitting needs a backend at wp-json/contact-form-7/v1/contact-forms/166/feedback (not included).
+  - Contact form: same fields as before. Submit posts to https://api.lmd.com.eg/api/inquiry (see lmd-inquiry.js). Golden Visa destination id and country_id still need client confirmation.
 
-LITE VARIANT: the two large brochure PDFs are not bundled (the buttons link to the originals on projects.lmdgreece.com) and the largest renders are recompressed. Everything else is identical to the full package.
+The Karaiskaki and Archimidous brochure PDFs are in wp-content/uploads/2026/04/ and the buttons link to those files. The Reeds brochure button still goes to the contact form. The largest renders are recompressed.
