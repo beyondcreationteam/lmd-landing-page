@@ -10,7 +10,7 @@ FILES
 v2 CHANGES
   1. New project "The Reeds" (#the-reeds) cloned from the Karaiskaki template: wordmark, heading, details, brochure + viewing buttons, carousel.
      Added to the contact form project dropdown (and to the local CF7 validation schema) and to the card row. Sourced facts: lmd.com.eg/en/residential/the-reeds
-  2. The living-room image above the projects is replaced by a row of project cards (Archimidous 5, Karaiskaki 15, The Reeds), each linking to its anchor.
+  2. The living-room image above the projects is replaced by a row of project cards (The Reeds, Archimidous 5, Karaiskaki 15), each linking to its anchor.
      "Our Projects" in the nav now points at the card row (#projects). Anchors: #karaiskaki, #archimidous, #the-reeds.
   3. Newsletter heading "Stay Ahead with" plus the LMD Greece logo. The phrase is not under the header or footer logos.
 
