@@ -1,0 +1,61 @@
+name: Deploy to AWS EKS
+
+on:
+  push:
+    branches:
+      - main
+  workflow_dispatch:
+
+permissions:
+  id-token: write
+  contents: read
+
+concurrency:
+  group: deploy-${{ github.ref }}
+  cancel-in-progress: false
+
+env:
+  AWS_REGION: us-east-1
+  ECR_REGISTRY: 717279699473.dkr.ecr.us-east-1.amazonaws.com
+  IMAGE_TAG: ${{ github.sha }}
+  # PROD
+  PROD_ECR_REPO: prod/lmd-landing-page
+  PROD_EKS_CLUSTER_NAME: beyondcreation-prod
+  PROD_EKS_NAMESPACE: prod-lmd
+  PROD_HELM_RELEASENAME: prod-lmd-landing
+  PROD_HELM_VALUES_FILE: values-main.yaml
+
+jobs:
+  deploy:
+    name: Build, push to ECR, deploy to EKS
+    runs-on: ubuntu-latest
+    if: github.ref == 'refs/heads/main'
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Configure AWS credentials
+        uses: aws-actions/configure-aws-credentials@v4
+        with:
+          role-to-assume: arn:aws:iam::717279699473:role/GitHubAction-AssumeRoleWithAction
+          role-session-name: GitHub_to_AWS_via_FederatedOIDC
+          aws-region: ${{ env.AWS_REGION }}
+
+      - name: Login to Amazon ECR
+        uses: aws-actions/amazon-ecr-login@v2
+
+      - name: Build and push image
+        run: |
+          IMAGE=$ECR_REGISTRY/$PROD_ECR_REPO:$IMAGE_TAG
+          docker build -t "$IMAGE" .
+          docker push "$IMAGE"
+
+      - name: Deploy with Helm
+        run: |
+          aws eks update-kubeconfig --region $AWS_REGION --name $PROD_EKS_CLUSTER_NAME
+          helm upgrade --install $PROD_HELM_RELEASENAME ./helm \
+            --namespace $PROD_EKS_NAMESPACE \
+            -f helm/$PROD_HELM_VALUES_FILE \
+            --set image.tag=$IMAGE_TAG \
+            --wait --timeout 5m

@@ -1,0 +1,20 @@
+replicaCount: 1
+
+image:
+  repository: 717279699473.dkr.ecr.us-east-1.amazonaws.com/prod/lmd-landing-page
+
+ingress:
+  enabled: true
+  className: traefik
+  annotations:
+    cert-manager.io/cluster-issuer: letsencrypt
+    kubernetes.io/tls-acme: "true"
+  hosts:
+    - host: projects.lmdgreece.com
+      paths:
+        - path: /
+          pathType: Prefix
+  tls:
+    - hosts:
+        - projects.lmdgreece.com
+      secretName: projects.lmdgreece.com
