@@ -273,6 +273,14 @@
     return [String(value)];
   }
 
+  function hasApiErrors(data) {
+    var errors = data && data.errors;
+    if (!errors) return false;
+    if (Array.isArray(errors)) return errors.length > 0;
+    if (typeof errors === "object") return Object.keys(errors).length > 0;
+    return true;
+  }
+
   function applyApiErrors(form, data) {
     var errors = data && data.errors;
     if (!errors || typeof errors !== "object" || Array.isArray(errors)) {
@@ -339,13 +347,13 @@
         if (text) {
           try { data = JSON.parse(text); } catch (err) { data = null; }
         }
-        if (response.ok && !(data && data.errors)) {
+        if (response.ok && !hasApiErrors(data)) {
           form.reset();
           clearFieldErrors(form);
           showResponse(form, "sent", THANK_YOU);
           return;
         }
-        if (data && data.errors) applyApiErrors(form, data);
+        if (hasApiErrors(data)) applyApiErrors(form, data);
         else showResponse(form, "failed", GENERAL_ERROR);
       });
     }).catch(function () {
