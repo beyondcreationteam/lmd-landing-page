@@ -15,11 +15,69 @@
 }
 html { scroll-behavior: smooth; }
 
-/* Inquiry validation uses the existing Contact Form 7 tip and response styles.
-   Keep the tips inside the column on narrow screens, and show the submit is busy. */
-#Contactus .wpcf7-not-valid-tip { max-width: 100%; overflow-wrap: anywhere; margin-top: 6px; }
-#Contactus .wpcf7-response-output { max-width: 100%; overflow-wrap: anywhere; }
-#Contactus .hf-form input[type="submit"]:disabled { opacity: 0.55; cursor: not-allowed; }
+/* Inquiry messages follow the contact form: Avenir Book, rounded grey fields, black outline button. */
+#Contactus .wpcf7-not-valid-tip {
+  max-width: 100%;
+  overflow-wrap: anywhere;
+  margin-top: 8px;
+  padding-left: 4px;
+  color: #8a2424;
+  font-family: "Avenir Book", Sans-serif;
+  font-size: 14px;
+  line-height: 1.4;
+}
+#Contactus .wpcf7-form-control.wpcf7-not-valid {
+  outline: 1px solid #8a2424;
+  outline-offset: 0;
+}
+#Contactus .wpcf7-response-output {
+  display: none;
+  box-sizing: border-box;
+  max-width: 100%;
+  margin: 18px 0 0;
+  padding: 14px 18px;
+  border: 0;
+  border-radius: 14px;
+  background: #e7e7e7;
+  color: #222;
+  font-family: "Avenir Book", Sans-serif;
+  font-size: 16px;
+  line-height: 1.45;
+  overflow-wrap: anywhere;
+}
+#Contactus .wpcf7 form.submitting .wpcf7-response-output,
+#Contactus .wpcf7 form.sent .wpcf7-response-output,
+#Contactus .wpcf7 form.failed .wpcf7-response-output,
+#Contactus .wpcf7 form.invalid .wpcf7-response-output {
+  display: block;
+}
+#Contactus .wpcf7 form.submitting .wpcf7-response-output {
+  background: #f3f3f3;
+  color: #555;
+}
+#Contactus .wpcf7 form.sent .wpcf7-response-output {
+  background: #e8f3ea;
+  color: #1d4d24;
+}
+#Contactus .wpcf7 form.failed .wpcf7-response-output {
+  background: #f6eaea;
+  color: #7a1f1f;
+}
+#Contactus .wpcf7 form.invalid .wpcf7-response-output {
+  background: #f6f1e4;
+  color: #5c4a12;
+}
+#Contactus .hf-form input[type="submit"]:disabled {
+  opacity: 0.55;
+  cursor: not-allowed;
+}
+@media (max-width: 767px) {
+  #Contactus .wpcf7-response-output {
+    margin-top: 14px;
+    padding: 12px 16px;
+    font-size: 15px;
+  }
+}
 @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
 
 /* ==========================================================================
