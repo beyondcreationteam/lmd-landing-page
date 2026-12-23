@@ -29,6 +29,7 @@
   var FORM_SELECTOR = "#Contactus .wpcf7-form";
   var THANK_YOU = "Thank you for your message. It has been sent.";
   var GENERAL_ERROR = "There was an error trying to send your message. Please try again later.";
+  var SENDING = "Sending your message…";
 
   var API_FIELD_TO_INPUT = {
     first_name: "your-name",
@@ -316,9 +317,19 @@
   function setSubmitting(form, busy) {
     var button = form.querySelector('input[type="submit"], button[type="submit"]');
     if (!button) return;
-    button.disabled = busy;
-    if (busy) button.setAttribute("aria-busy", "true");
-    else button.removeAttribute("aria-busy");
+    if (busy) {
+      if (!button.getAttribute("data-lmd-label")) {
+        button.setAttribute("data-lmd-label", button.value || "Submit");
+      }
+      button.value = "Sending…";
+      button.disabled = true;
+      button.setAttribute("aria-busy", "true");
+    } else {
+      var label = button.getAttribute("data-lmd-label");
+      if (label) button.value = label;
+      button.disabled = false;
+      button.removeAttribute("aria-busy");
+    }
   }
 
   function onSubmit(event) {
@@ -331,7 +342,7 @@
     var body = buildFormData(payload);
     form.setAttribute("data-lmd-sending", "1");
     setSubmitting(form, true);
-    showResponse(form, "submitting", "");
+    showResponse(form, "submitting", SENDING);
 
     fetch(LMD_INQUIRY.endpoint, {
       method: "POST",

@@ -25,4 +25,4 @@ Then open `http://127.0.0.1:8000/`.
 
 ## Forms
 
-The contact form keeps its current fields and posts to `https://api.lmd.com.eg/api/inquiry` as multipart form data (`lmd-inquiry.js`). Project ids and `country_id` live in the `LMD_INQUIRY` config in that file. The Mailchimp signup form is unchanged and still posts to the original list-manage URL.
+The contact form keeps its current fields and posts to `https://api.lmd.com.eg/api/inquiry` as multipart form data (`lmd-inquiry.js`). Project ids and `country_id` live in the `LMD_INQUIRY` config in that file. `index.html` loads that script and the first-party stylesheets with cache-busting queries, and nginx serves those files with `Cache-Control: no-cache` so a later edit is not held by the 7-day asset cache. The Mailchimp signup form is unchanged and still posts to the original list-manage URL.
