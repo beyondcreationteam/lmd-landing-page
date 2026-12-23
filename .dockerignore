@@ -3,7 +3,6 @@
 .gitignore
 .dockerignore
 Dockerfile
-deploy
 helm
 README.md
 README.txt
